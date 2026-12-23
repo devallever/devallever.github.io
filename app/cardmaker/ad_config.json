@@ -1,8 +1,8 @@
 {
   "switch": {
-    "open": true,
-    "inter": true,
-    "reward": true,
+    "open": false,
+    "inter": false,
+    "reward": false,
     "native": true,
     "banner": true
   },
